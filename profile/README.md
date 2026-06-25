@@ -1,6 +1,6 @@
 # rubberduck-vba | [rubberduckvba.ca](https://rubberduckvba.ca)
 
-**La demeure officielle de _Rubberduck VBA_ sur GitHub | The official home of _Rubberduck VBA_ on GitHub**
+**La demeure officielle de _Rubberduck VBA™_ sur GitHub | The official home of _Rubberduck VBA™_ on GitHub**
 
 <img width="863" height="251" alt="vivat-cucumis-stonecore" src="https://github.com/user-attachments/assets/39c1cda5-f21b-419f-b285-1c7558ccbfaf" />
 
@@ -8,7 +8,7 @@
 
 **La clé 18089** d'une table de ressources dans **VBE7INTL.DLL** a été découverte le **2016-05-26** par le contributeur Rubberduck historique @Comintern - un petit trésor caché au milieu de libellés autrement ordinaires.
 
-Le projet Rubberduck a toujours voulu faire quelque chose de cette phrase, et donc **Rubberduck Core** se l'approprie - en faisant du langage Visual Basic et de l'héritage de son code source le proverbial concombre. L'écrire en latin et le graver dans la pierre lui fait dire "ceci était là bien avant vous, et sera toujours là bien après vous".
+Le projet _Rubberduck_ a toujours voulu faire quelque chose de cette phrase, et donc **Rubberduck Core** se l'approprie - en faisant du langage Visual Basic et de l'héritage de son code source le proverbial concombre. L'écrire en latin et le graver dans la pierre lui fait dire "ceci était là bien avant vous, et sera toujours là bien après vous".
 
 ```
 STRINGTABLE
@@ -30,7 +30,7 @@ LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
 
 **Key 18089** of an English-US string resource table within **VBE7INTL.DLL** was found on **2016-05-26** by historical Rubberduck contributor @Comintern - a little gem hidden between otherwise ordinarily boring label captions.
 
-The Rubberduck project always wanted to do something with this, and so **RDCore** appropriates it - making the Visual Basic language and its legacy source code the proverbial cucumber that shall live on. Writing it in Latin and carving it in stone makes it say "this was here well before you, and will still be there well after you".
+The _Rubberduck_ project always wanted to do something with this, and so **RDCore** appropriates it - making the Visual Basic language and its legacy source code the proverbial cucumber that shall live on. Writing it in Latin and carving it in stone makes it say "this was here well before you, and will still be there well after you".
 
 ---
 
