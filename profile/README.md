@@ -1,14 +1,22 @@
-# rubberduck-vba | [rubberduckvba.ca](https://rubberduckvba.ca)
+## rubberduck-vba | [rubberduckvba.ca](https://rubberduckvba.ca)
 
 **La demeure officielle de _Rubberduck VBA™_ sur GitHub | The official home of _Rubberduck VBA™_ on GitHub**
 
 <img width="863" height="251" alt="vivat-cucumis-stonecore" src="https://github.com/user-attachments/assets/39c1cda5-f21b-419f-b285-1c7558ccbfaf" />
 
+---
+👉 Référentiels | Repositories  
+> - [RDCore](https://github.com/rubberduck-vba/RDCore) • Plateforme de langage LSP | _LSP Language Platform_  
+> - [Rubberduck](https://github.com/rubberduck-vba/Rubberduck) • Complément VBIDE (archivé) | _VBIDE Add-in (archived)_  
+> - [Voir tout | See all](https://github.com/orgs/rubberduck-vba/repositories)
+
+---
 ### V I V A T ❤️ C U C U M I S ™
 
-**La clé 18089** d'une table de ressources dans **VBE7INTL.DLL** a été découverte le **2016-05-26** par le contributeur Rubberduck historique @Comintern - un petit trésor caché au milieu de libellés autrement ordinaires.
-
-Le projet _Rubberduck_ a toujours voulu faire quelque chose de cette phrase, et donc **Rubberduck Core** se l'approprie - en faisant du langage Visual Basic et de l'héritage de son code source le proverbial concombre. L'écrire en latin et le graver dans la pierre lui fait dire "ceci était là bien avant vous, et sera toujours là bien après vous".
+> <sup><a id="link_EnglishBelow" href="#EN">English below</a></sup>  
+> **La clé 18089** d'une table de ressources dans **VBE7INTL.DLL** a été découverte le **2016-05-26** par le contributeur Rubberduck historique @Comintern - un petit trésor caché au milieu de libellés autrement ordinaires.
+> 
+> Le projet _Rubberduck_ a toujours voulu faire quelque chose de cette phrase, et donc **Rubberduck Core** se l'approprie - en faisant du langage Visual Basic et de l'héritage de son code source le proverbial concombre. L'écrire en latin et le graver dans la pierre lui fait dire "ceci était là bien avant vous, et sera toujours là bien après vous".
 
 ```
 STRINGTABLE
@@ -27,22 +35,23 @@ LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
  18092, "Break On Unhandled"
 }
 ```
+> <sup><a id="EN">English</a></sup>  
+> **Key 18089** of an English-US string resource table within **VBE7INTL.DLL** was found on **2016-05-26** by historical Rubberduck contributor @Comintern - a little gem hidden between otherwise ordinarily boring label captions.
+>
+> The _Rubberduck_ project always wanted to do something with this, and so **RDCore** appropriates it - making the Visual Basic language and its legacy source code the proverbial cucumber that shall live on. Writing it in Latin and carving it in stone makes it say "this was here well before you, and will still be there well after you".
 
-**Key 18089** of an English-US string resource table within **VBE7INTL.DLL** was found on **2016-05-26** by historical Rubberduck contributor @Comintern - a little gem hidden between otherwise ordinarily boring label captions.
-
-The _Rubberduck_ project always wanted to do something with this, and so **RDCore** appropriates it - making the Visual Basic language and its legacy source code the proverbial cucumber that shall live on. Writing it in Latin and carving it in stone makes it say "this was here well before you, and will still be there well after you".
 
 ---
-
-# Téléchargements | Downloads
-
-Vous trouverez dans ce dépôt les documents publics suivants en accès libre, offerts pour fins de référence et de documentation :
+## Téléchargements | Downloads
+<a id="anchor_dl_fr">Français</a>  
+Vous trouverez dans ce référentiel les documents publics suivants en accès libre, offerts pour fins de référence et de documentation :
 
 - [**MS-VBAL**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/%5BMS-VBAL%5D.pdf) : La version de la spécification du langage de programmation _Visual Basic for Appplication_ (VBA) de Microsoft utilisée par 9562-7303 Québec inc. pour l'implémentation du serveur de langage (LSP) de **RDCore**.
 - [**Rubberduck Style Guide (2023 Edition)**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/Rubberduck%20Style%20Guide%20(2023%20Edition).pdf) : Le document original publié en juin 2023 par Mathieu Guindon (anglais seulement).
 - [**Rubberduck Style Guide (2nd Edition) - EN**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/Rubberduck%20Style%20Guide%20(2nd%20Edition%20-%20EN).pdf) : 2e édition (version anglaise), publiée avril 2026 par 9562-7303 Québec inc.
 - [**Rubberduck Style Guide (2e Edition) - FR**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/Rubberduck%20Style%20Guide%20(2e%20Edition%20-%20FR).pdf) : 2e édition (version française), publiée avril 2026 par 9562-7303 Québec inc.
 
+<a id="anchor_dl_en">English</a>  
 This repository is home to the following public documents, freely available for reference and documentation purposes:
 - [**MS-VBAL**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/%5BMS-VBAL%5D.pdf): The specific version of the _Visual Basic for Appplication_ (VBA) language specifications from Microsoft, used by 9562-7303 Québec inc. to implement the language server (LSP) in **RDCore**.
 - [**Rubberduck Style Guide (2023 Edition)**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/Rubberduck%20Style%20Guide%20(2023%20Edition).pdf): The original document published in June 2023 by Mathieu Guindon (English only).
