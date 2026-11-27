@@ -1,4 +1,6 @@
-## rubberduck-vba | [rubberduckvba.ca](https://rubberduckvba.ca)
+## rubberduck-vba
+
+[rubberduckvba.ca](https://rubberduckvba.ca)
 
 **La demeure officielle de _Rubberduck VBA™_ sur GitHub | The official home of _Rubberduck VBA™_ on GitHub**
 
@@ -7,6 +9,10 @@
 ---
 👉 Référentiels | Repositories  
 > - [RDCore](https://github.com/rubberduck-vba/RDCore) • Plateforme de langage LSP | _LSP Language Platform_  
+> - [RDCore.Web](https://github.com/rubberduck-vba/RDCore.Web) • Extension plateforme pour VBScript & ASP.NET | _VBScript & ASP.NET platform extension_  
+> - [RDCore.HexIDE](https://github.com/rubberduck-vba/RDCore.HexIDE) • Client LSP pour HexIDE (complément) | _LSP Client for HexIDE (add-in)_  
+> - [RDCore.VSCode](https://github.com/rubberduck-vba/RDCore.VSCode) • Client LSP pour VSCode (extension) | _LSP Client for VSCode (extension)_  
+> - [RDCore.Demo.NavalBattle](https://github.com/rubberduck-vba/RDCore.Demo.NavalBattle) • Démo RDForms | _RDForms Demo_  
 > - [Rubberduck](https://github.com/rubberduck-vba/Rubberduck) • Complément VBIDE (archivé) | _VBIDE Add-in (archived)_  
 > - [Voir tout | See all](https://github.com/orgs/rubberduck-vba/repositories)
 
