@@ -1,20 +1,22 @@
-## rubberduck-vba
+# rubberduck-vba
+<sup>_Ce document est disponible en [français](./README.fr.md)_</sup>
 
-[rubberduckvba.ca](https://rubberduckvba.ca)
+![VIVAT CUCUMIS](https://github.com/user-attachments/assets/39c1cda5-f21b-419f-b285-1c7558ccbfaf)
+<h6 align='center'>V I V A T ❤️ C U C U M I S ™</h6>
+<p align='center'><small><a href='https://rubberduckvba.ca'>rubberduckvba.ca</a></small></p>
+<hr/>
 
-**La demeure officielle de _Rubberduck VBA™_ sur GitHub | The official home of _Rubberduck VBA™_ on GitHub**
+## Référentiels | Repositories
 
-<img width="863" height="251" alt="vivat-cucumis-stonecore" src="https://github.com/user-attachments/assets/39c1cda5-f21b-419f-b285-1c7558ccbfaf" />
-
----
-👉 Référentiels | Repositories  
-> - [RDCore](https://github.com/rubberduck-vba/RDCore) • Plateforme de langage LSP | _LSP Language Platform_  
-> - [RDCore.Web](https://github.com/rubberduck-vba/RDCore.Web) • Extension plateforme pour VBScript & ASP.NET | _VBScript & ASP.NET platform extension_  
-> - [RDCore.HexIDE](https://github.com/rubberduck-vba/RDCore.HexIDE) • Client LSP pour HexIDE (complément) | _LSP Client for HexIDE (add-in)_  
-> - [RDCore.VSCode](https://github.com/rubberduck-vba/RDCore.VSCode) • Client LSP pour VSCode (extension) | _LSP Client for VSCode (extension)_  
-> - [RDCore.Demo.NavalBattle](https://github.com/rubberduck-vba/RDCore.Demo.NavalBattle) • Démo RDForms | _RDForms Demo_  
-> - [Rubberduck](https://github.com/rubberduck-vba/Rubberduck) • Complément VBIDE (archivé) | _VBIDE Add-in (archived)_  
-> - [Voir tout | See all](https://github.com/orgs/rubberduck-vba/repositories)
+| Nom/Name | FR | EN |
+|---|---|---|
+|**[RDCore](https://github.com/rubberduck-vba/RDCore)** | Plateforme de langage LSP | LSP Language Platform | 
+|[RDCore.Web](https://github.com/rubberduck-vba/RDCore.Web) | Extension plateforme pour VBScript & ASP.NET | VBScript & ASP.NET platform extension |  
+|[RDCore.HexIDE](https://github.com/rubberduck-vba/RDCore.HexIDE) | Client LSP pour HexIDE (complément) | LSP Client for HexIDE (add-in) |  
+|[RDCore.VSCode](https://github.com/rubberduck-vba/RDCore.VSCode) | Client LSP pour VSCode (extension) | LSP Client for VSCode (extension) |  
+|[RDCore.Demo.NavalBattle](https://github.com/rubberduck-vba/RDCore.Demo.NavalBattle) | Démo Plateforme | Platform Demo | 
+|**[Rubberduck](https://github.com/rubberduck-vba/Rubberduck)** | Complément VBIDE (archivé) | VBIDE Add-in (archived) |
+||[Voir tout](https://github.com/orgs/rubberduck-vba/repositories)|[See all](https://github.com/orgs/rubberduck-vba/repositories)|
 
 ---
 ### V I V A T ❤️ C U C U M I S ™
@@ -63,12 +65,6 @@ This repository is home to the following public documents, freely available for 
 - [**Rubberduck Style Guide (2023 Edition)**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/Rubberduck%20Style%20Guide%20(2023%20Edition).pdf): The original document published in June 2023 by Mathieu Guindon (English only).
 - [**Rubberduck Style Guide (2nd Edition) - EN**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/Rubberduck%20Style%20Guide%20(2nd%20Edition%20-%20EN).pdf): 2nd edition (English version), published in April 2026 by 9562-7303 Québec inc.
 - [**Rubberduck Style Guide (2e Edition) - FR**](https://github.com/rubberduck-vba/.github/blob/a68bea24965c2efcd98cd8b8dc30d1d045de0767/assets/Rubberduck%20Style%20Guide%20(2e%20Edition%20-%20FR).pdf): 2nd edition (French version), published in April 2026 by 9562-7303 Québec inc.
-
-
-<hr/>
-<p align='left' style='margin-left: 32px;'>
-<a href='https://rubberduck-vba.github.io/RDCore/index.fr.html'>ACCUEIL</a> • <a href='https://rubberduck-vba.github.io/RDCore/index.html'>HOME</a>  | ℹ️ <a href='https://rubberduck-vba.github.io/RDCore/introduction.fr.html'>BIENVENUE</a> • <a href='https://rubberduck-vba.github.io/RDCore/introduction.html'>WELCOME</a>  | 🧩 <a href='https://rubberduck-vba.github.io/RDCore/getting-started.fr.html'>BÂTISSONS</a> • <a href='https://rubberduck-vba.github.io/RDCore/getting-started.html'>BUILD</a>  | <a href='https://rubberduck-vba.github.io/RDCore/specs/rd-vbal.html'><strong>RD-VBAL</strong></a>  |  <a href='https://rubberduck-vba.github.io/RDCore/api/RDCore.SDK.Model.Errors.VBCompileErrorId.html'>SDK</a>  | 🌐 <a href='https://rubberduckvba.ca'>rubberduckvba.ca</a>
-</p>
 
 <hr/>
 <p align='center'><img alt='Logo™ 9562-7303 Québec inc.' src='vector-ducky.svg' style='width:200px; align:center;' /></p>
