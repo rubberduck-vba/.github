@@ -1,7 +1,7 @@
 # rubberduck-vba
 <sup>_This document is available in [English](./README.md)_</sup>
 
-<img width="100%" alt="premium-stone-vivat-cucumis" src="profile/vivat-cucumis-stonecore.png" />
+<img alt='VIVAT CUCUMIS' src='profile/vivat-cucumis-stonecore.png' style='width:100%; align:center;' />
 <h6 align='center'>V I V A T ❤️ C U C U M I S ™</h6>
 <p align='center'><small><a href='https://rubberduckvba.ca'>rubberduckvba.ca</a></small></p>
 <hr/>
