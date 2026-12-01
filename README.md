@@ -10,7 +10,7 @@
 
 **Key 18089** of an English-US string resource table within **VBE7INTL.DLL** was found on **2016-05-26** by historical Rubberduck contributor @Comintern - a little gem hidden between otherwise ordinarily boring label captions.
 
-The _Rubberduck_ project always wanted to do something with this, and so **RDCore** appropriates it - making the Visual Basic language and its legacy source code the proverbial cucumber that shall live on. Writing it in Latin and carving it in stone makes it say "this was here well before you, and will still be there well after you".
+The _Rubberduck_ project always wanted to do something with this, and so **RDCore** appropriates it - making the Visual Basic language and its legacy source code the proverbial cucumber that shall live on. Writing it in Latin and carving it in stone makes it say "this language is immortal".
 
 ```
 STRINGTABLE
