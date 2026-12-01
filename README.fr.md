@@ -6,11 +6,13 @@
 <p align='center'><small><a href='https://rubberduckvba.ca'>rubberduckvba.ca</a></small></p>
 <hr/>
 
-# VIVAT CUCUMIS
+### V I V A T ❤️ C U C U M I S ™
 
 **La clé 18089** d'une table de ressources dans **VBE7INTL.DLL** a été découverte le **2016-05-26** par le contributeur Rubberduck historique @Comintern - un petit trésor caché au milieu de libellés autrement ordinaires.
  
-Le projet _Rubberduck_ a toujours voulu faire quelque chose de cette phrase, et donc **Rubberduck Core** se l'approprie - en faisant du langage Visual Basic et de l'héritage de son code source le proverbial concombre. L'écrire en latin et le graver dans la pierre lui fait dire "ce langage est immortel".
+Le projet _Rubberduck_ a toujours voulu faire quelque chose de cette phrase, et donc **Rubberduck Core** se l'approprie - en faisant du langage Visual Basic et de l'héritage de son code source le proverbial concombre.  
+
+L'écrire en latin et le graver dans la pierre lui fait dire "ce langage est immortel".
 
 ```
 STRINGTABLE
