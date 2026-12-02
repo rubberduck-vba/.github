@@ -1,7 +1,7 @@
 # rubberduck-vba
 <sup>_Ce document est disponible en [français](./README.fr.md)_</sup>
 
-<img alt='VIVAT CUCUMIS' src='vivat-cucumis-stonecore.png' style='width:100%; align:center;' />
+<img alt='VIVAT CUCUMIS' src='profile/vivat-cucumis-stonecore.png' style='width:100%; align:center;' />
 <h6 align='center'>V I V A T ❤️ C U C U M I S ™</h6>
 <p align='center'><small><a href='https://rubberduckvba.ca'>rubberduckvba.ca</a></small></p>
 <hr/>
@@ -33,7 +33,7 @@ LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
 ```
 
 <hr/>
-<p align='center'><img alt='Logo™ 9562-7303 Québec inc.' src='vector-ducky.svg' style='width:200px; align:center;' /></p>
+<p align='center'><img alt='Logo™ 9562-7303 Québec inc.' src='profile/vector-ducky.svg' style='width:200px; align:center;' /></p>
 <h6 align='center'>V I V A T ❤️ C U C U M I S ™</h6>
 <p align='center' style='font-size:8pt;'>
 <small>© Copyright <strong>9562-7303 Québec inc.</strong> (2026)<br/>
